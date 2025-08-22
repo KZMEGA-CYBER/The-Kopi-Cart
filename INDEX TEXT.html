@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Kopi Cart</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <div class="logo">🛍️ The Kopi Cart</div>
+    <nav>
+      <a href="#">Home</a>
+      <a href="#">Produk</a>
+      <a href="#">Hubungi</a>
+    </nav>
+  </header>
+
+  <!-- Banner -->
+  <section class="banner">
+    <h1>Selamat Datang ke The Kopi Cart</h1>
+    <p>Dapatkan produk terbaik dengan harga istimewa!</p>
+  </section>
+
+  <!-- Produk -->
+  <main>
+    <section class="produk">
+      <div class="item">
+        <img src="kopikampung.jpg" alt="Kopi Ais Kampung">
+        <h2>Kopi Ais Kampung</h2>
+        <p class="price">RM5</p>
+        <button onclick="addToCart('Kopi Ais Kampung', 5)">Tambah ke Troli</button>
+      </div>
+      <div class="item">
+        <img src="caramellatte.jpg" alt="Caramel Latte">
+        <h2>Caramel Latte</h2>
+        <p class="price">RM6</p>
+        <button onclick="addToCart('Caramel Latte', 6)">Tambah ke Troli</button>
+      </div>
+      <div class="item">
+        <img src="hazelnutlatte.jpg" alt="Hazelnut Latte Ais">
+        <h2>Hazelnut Latte Ais</h2>
+        <p class="price">RM6</p>
+        <button onclick="addToCart('Hazelnut Latte Ais', 6)">Tambah ke Troli</button>
+      </div>
+    </section>
+
+    <!-- Troli -->
+    <aside class="troli">
+      <h2>🛒 Troli Anda</h2>
+      <ul id="cart"></ul>
+      <p id="total">Jumlah: RM0</p>
+      <button class="checkout-btn" onclick="toggleCheckout()">Checkout</button>
+
+      <!-- Form Checkout -->
+      <form id="checkoutForm" style="display:none; margin-top:15px;">
+        <h3>Maklumat Pelanggan</h3>
+        <input type="text" id="nama" placeholder="Nama Penuh" required><br>
+        <input type="text" id="telefon" placeholder="No Telefon" required><br>
+        <textarea id="alamat" placeholder="Alamat Penghantaran" required></textarea><br>
+        <button type="button" onclick="submitOrder()">Hantar Order</button>
+      </form>
+    </aside>
+  </main>
+
+  <footer>
+    <p>© 2025 The Kopi Cart | Dibina dengan ❤️</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
